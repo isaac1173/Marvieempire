@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+	<meta charset='UTF-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+	<title>Checkout</title>
+	<link rel='stylesheet' href='hair.css'></head>
+	<body>
+		<section class='page-hero'>
+			<div class='container'>
+				<h1>Checkout</h1>
+			</div>
+		</section>
+		<section class='section'>
+			<div class='container checkout-grid'>
+				<form class='checkout-form' id='checkoutForm'>
+					<input type='text' id='fullName' placeholder='Full Name' required>
+					<input type='tel' id='phone' placeholder='Phone Number' required>
+					<input type='email' id='checkoutEmail' placeholder='Email Address' required>
+					<input type='text' id='address' placeholder='Delivery Address' required>
+					<input type='text' id='city' placeholder='City / State' required><select id='paymentMethod' required>
+						<option value=''>Select Payment Method</option>
+						<option value='Bank Transfer'>Bank Transfer</option>
+						<option value='Cash on Delivery'>Cash on Delivery</option>
+					</select>
+					<textarea id='orderNote' rows='4' placeholder='Order Notes'>
+						
+					</textarea>
+					
+<a href="https://wa.me/2349023039093?text=I%20want%20to%20PLACE%20YOUR%20ORDER" class="btn primary">Order Now</a>
+				</form>
+				<div class='checkout-summary'>
+					<div id='checkoutItems'>
+						
+					</div>
+					<p>Total Items: <span id='checkoutTotalItems'>0</span></p>
+					<p>Total Price: <strong id='checkoutTotal'>₦0</strong></p>
+				</div>
+			</div>
+		</section>
+		<div class='cart-popup' id='cartPopup'>
+			
+		</div>
+		<script src='hair.js'></script>
+	</body>
+	</html>

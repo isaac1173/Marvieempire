@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+	<meta charset='UTF-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+	<title>Admin</title>
+	<link rel='stylesheet' href='hair.css'>
+</head>
+<body class='admin-body'>
+	<div class='admin-layout'>
+		<aside class='admin-sidebar'>
+			<div class='admin-logo'>Bliss <span>Admin</span>
+			</div>
+		</aside>
+		<main class='admin-main'>
+			<div class='admin-topbar'>
+				<h1>Admin Dashboard</h1>
+				<button class='btn secondary' id='logoutBtn'>Logout</button>
+			</div>
+			<section class='admin-section'>
+				<div class='admin-cards'>
+					<div class='admin-card'>
+						<h3>Total Products</h3>
+						<p id='totalProducts'>0</p>
+					</div>
+					<div class='admin-card'>
+						<h3>Total Orders</h3>
+						<p id='totalOrders'>0</p>
+					</div>
+					<div class='admin-card'>
+						<h3>Total Customers</h3>
+						<p id='totalCustomers'>0</p>
+					</div>.
+				</div>
+			</section>
+			<section class='admin-section'>
+				<div class='admin-block'>
+					<h2>Add Product</h2>
+					<form id='productForm' class='admin-form'>
+						<input type='text' id='productName' placeholder='Product Name' required>
+						<input type='number' id='productPrice' placeholder='Price' required>
+						<input type='text' id='productCategory' placeholder='Category' required>
+						<input type='text' id='productImage' placeholder='Image URL' required>
+						<textarea id='productDescription' rows='4' placeholder='Product Description' required>
+							
+						</textarea>
+						<button type='submit' class='btn primary'>Add Product</button>
+					</form>
+				</div>
+				<div class='admin-block'>
+					<h2>All Products</h2>
+					<table class='admin-table'>
+						<thead>
+							<tr>
+								<th>Name</th>
+								<th>Price</th>
+								<th>Category</th>
+								<th>Action</th>
+							</tr>
+						</thead>
+						<tbody id='adminProductList'>
+							
+						</tbody>
+					</table>
+				</div>
+				<div class='admin-block'>
+					<h2>Orders</h2>
+					<table class='admin-table'>
+						<thead>
+							<tr>
+								<th>Customer</th>
+								<th>Phone</th>
+								<th>Payment</th>
+								<th>Total</th>
+								<th>Action</th>
+							</tr>
+						</thead>
+						<tbody id='adminOrderList'>
+							
+						</tbody>
+					</table>
+				</div>
+				<div class='admin-block'>
+					<h2>Customers</h2>
+					<table class='admin-table'>
+						<thead>
+							<tr>
+								<th>Name</th>
+								<th>Email</th>
+							</tr>
+						</thead>
+						<tbody id='adminCustomerList'>
+							
+						</tbody>
+					</table>
+				</div>
+			</section>
+		</main>
+	</div>
+	<div class='cart-popup' id='cartPopup'>
+		
+	</div>
+	<script src='admin.js'></script>
+</body>
+</html>

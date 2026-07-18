@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+	<meta charset='UTF-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+	<title>Cart</title>
+	<link rel='stylesheet' href='hair.css'>
+</head>
+<body>
+	<header class='header'>
+		<div class='container nav'>
+			<div class='logo'>Marvie <span>Hair Accessories</span>
+			</div>
+		</div>
+	</header>
+	<section class='page-hero'>
+		<div class='container'>
+			<h1>Your Cart</h1>
+		</div>
+	</section>
+	<section class='section'>
+		<div class='container cart-page'>
+			<div class='cart-table-wrap'>
+				<table class='cart-table'>
+					<thead>
+						<tr>
+							<th>Product</th>
+							<th>Price</th>
+							<th>Action</th>
+						</tr>
+					</thead>
+					<tbody id='cartItems'>
+						
+					</tbody>
+				</table>
+			</div>
+			<div class='cart-summary'>
+				<p>Total Items: <span id='totalItems'>0</span>
+				</p>
+				<p>Total Price: <strong id='cartTotal'>₦0</strong>
+				</p>
+				<a href='checkout.html' class='btn primary'>Proceed to Checkout</a>
+				<button class='btn secondary' id='clearCartBtn'>Clear Cart</button>
+			</div>
+		</div>
+	</section>
+	<script src='hair.js'></script>
+</body>
+</html>

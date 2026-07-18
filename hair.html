@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+	<meta charset='UTF-8'>
+	<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+	<title>Marvie Hair Accessories</title>
+	<link rel='stylesheet' href='hair.css'>
+	<link rel='preconnect' href='https://fonts.googleapis.com'>
+	<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+	<link href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap' rel='stylesheet'>
+</head>
+<body>
+	<header class='header'>
+		<div class='container nav'>
+			<div class='logo'>Marvie <span>Hair Accessories</span>
+			</div>
+			<nav class='navbar' id='navbar'>
+				<a href='index.html'>Home</a>
+				<a href='shophair.html'>Shop</a>
+				<a href='#about'>About</a>
+				<a href='#contact'>Contact</a>
+			</nav><div class='nav-actions'>
+				<button class='icon-btn cart-btn' onclick="window.location.href='cart.html'">🛒 
+					<span id='cartCount'>0</span>
+				</button>
+				<button class='menu-btn' id='menuBtn'>☰</button>
+			</div>
+		</div>
+	</header>
+	<section class='hero'>
+		<div class='container hero-content'>
+			<div class='hero-text'>
+				<p class='tag'>Luxury Hair Accessories for Every Style</p>
+				<h1>Upgrade Your Beauty with Premium Hair Accessories</h1>
+				<p>Discover elegant wigs, scrunchies, hair clips, headbands, bonnets, scarves, and more.</p>
+				<div class='hero-buttons'>
+					<a href='shophair.html' class='btn primary'>Shop Now</a>
+					<a href='signup.html' class='btn secondary'>Create Account</a>
+				</div>
+			</div>
+			<div class='hero-image'>
+				<img src='https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=900&q=80'>
+			</div>
+		</div>
+	</section>
+	<section class='section' id='featured'>
+		<div class='container'>
+			<div class='section-head'>
+				<h2>Featured Products</h2>
+			</div>
+			<div class='products-grid'>
+				<div class='product-card'>
+					<img src='https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80'>
+					<div class='product-info'>
+						<h3>Silk Scrunchie Set</h3>
+						<p class='price'>₦6,500</p>
+						<button class='btn small add-cart' data-name='Silk Scrunchie Set' data-price='6500'>Add to Cart</button>
+					</div>
+				</div>
+				<div class='product-card'>
+					<img src='https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80'>
+					<div class='product-info'>
+						<h3>Luxury Headband</h3>
+						<p class='price'>₦8,000</p>
+						<button class='btn small add-cart' data-name='Luxury Headband' data-price='8000'>Add to Cart</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class='section bg-light' id='about'>
+		<div class='container about-grid'><div>
+			<img src='https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80'>
+		</div>
+		<div class='about-text'>
+			<h2>About Marvie Hair Accessories</h2>
+			<p>Marvie Hair Accessories is a beauty brand dedicated to helping women look stylish and confident with premium hair essentials.</p>
+		</div>
+	</div>
+</section>
+<footer class='footer' id='contact'>
+	<div class='container footer-grid'>
+		<div><h3>Marvie Hair Accessories</h3>
+			<p>Luxury hair accessories for every queen.</p>
+		</div>
+		<div>
+			<h4>Quick Links</h4>
+			<ul>
+				<li><a href='shophair.html'>Shop</a></li>
+				<li><a href='login.html'>Login</a>
+				</li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contact</h4>
+			<p>WhatsApp: +23409023039093</p>
+			<p>Email: info@Marviehair.com</p>
+		</div>
+	</div>
+</footer>
+<div class='cart-popup' id='cartPopup'>
+</div>
+<script src='hair.js'></script>
+</body>
+</html>
