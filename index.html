@@ -1,105 +1,434 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marvie Empire | Luxury Perfumes</title>
-    <style>
-        /* Base Reset */
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fcfaf7; color: #333333; line-height: 1.6; }
-
-        /* Navigation */
-        nav { background-color: #ffffff; padding: 15px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
-        nav a { text-decoration: none; color: #555555; font-weight: 600; font-size: 14px; }
-        nav a:hover { color: #bfa15f; }
-
-        /* Header */
-        header { text-align: center; padding: 50px 20px; background-color: #ffffff; border-bottom: 1px solid #eaeaea; }
-        header h1 { font-size: 2.2rem; color: #1a1a1a; margin-bottom: 10px; }
-        header p { font-size: 1.1rem; color: #666666; margin-bottom: 20px; }
-        .cta-btn { background-color: #1a1a1a; color: #ffffff; padding: 12px 30px; text-decoration: none; border-radius: 4px; }
-        .cta-btn:hover { background-color: #bfa15f; }
-
-        /* Grid System (Responsive) */
-        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1200px; margin: 40px auto; padding: 0 20px; }
-        .product-card { background-color: #ffffff; border: 1px solid #eaeaea; border-radius: 8px; padding: 25px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
-        .product-card:hover { transform: translateY(-5px); }
-        .price { color: #bfa15f; font-weight: 700; font-size: 1.25rem; margin: 10px 0; }
-        .order-btn { display: block; background-color: #1a1a1a; color: #ffffff; padding: 10px; text-decoration: none; border-radius: 4px; font-size: 14px; }
-        .order-btn:hover { background-color: #25D366; }
-
-        /* Footer */
-        footer { background-color: #1a1a1a; color: #aaaaaa; padding: 40px 20px; text-align: center; }
-        
-        /* Responsive Fixes */
-        @media (max-width: 480px) { header h1 { font-size: 1.7rem; } nav { flex-direction: column; } }
-    </style>
+  <meta charset="UTF-8">
+  <!-- This line is the only change! It stops phones from shrinking your text into tiny dots -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marvie Empire | Luxury Perfumes</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav><a href="#">Home</a><a href="#">Products</a></nav>
-    <header><h1>Marvie Luxury Perfumes</h1><p>Original scents for all.</p><a href="#shop" class="cta-btn">Shop Now</a></header>
-    <main id="shop">
-        <div class="products-grid">
-            <div class="product-card"><h3>Dior Sauvage</h3><p class="price">₦11,500</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <div class="product-card"><h3>Bleu De Chanel</h3><p class="price">₦9,000</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <div class="product-card"><h3>Tom Ford</h3><p class="price">₦9,500</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <!-- More products omitted for brevity, add similar blocks -->
-        </div>
-    </main>
-    <footer><p>&copy; 2026 Marvie Empire.</p></footer>
+<header>
+  <div class="logo"></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Contact.html">Contact</a>
+    <a href="#products">Products</a>
+    <a href="aboutus.html">About</a>
+    <a href="hair.html">HAIR ACCESSORIES</a>	 
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Marvie Luxury perfumes for Everyone</h1>
+    <p>Original perfumes for men and women.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="search-section">
+  <input id="search" placeholder="Search perfumes...">
+</section>
+
+<section id="products">
+  <h2>Our Perfumes</h2>
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="https://bing.com" alt="Dior Sauvage">
+      <div class="product-info">
+        <h3>Dior Sauvage</h3>
+		<h4>11,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.net">
+      <div class="product-info">
+        <h3>Bleu De Chanel</h3>
+		<h4>9,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>Tom Ford Oud Wood</h3>
+		<h4>9,500</h4>
+        <a href="https://wa.me Wood" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.com" alt="Versace Eros">
+      <div class="product-info">
+        <h3>Versace Eros</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+   <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>original</h3>
+		<h4>5,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>	
+
+   <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>coconut oil perfume</h3>
+		<h4>3,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+ <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>touch pink</h3>
+		<h4>2,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+ <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>bloom perfume</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>choco musk</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.net">
+      <div class="product-info">
+        <h3>oil perfume</h3>
+		<h4>1,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>peach talk</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>confetti spray</h3>
+		<h4>5,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>storm spray</h3>
+		<h4>4,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>riggs spray</h3>
+		<h4>4,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>9pm spray</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>small mosuf spray</h3>
+		<h4>4,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>big mosuf perfume</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>vanilla crush</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>candy crush</h3>
+		<h4>3,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Marvie Empire.</p>
+</footer>
 </body>
 </html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marvie Empire | Luxury Perfumes</title>
-    <style>
-        /* Base Reset */
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fcfaf7; color: #333333; line-height: 1.6; }
-
-        /* Navigation */
-        nav { background-color: #ffffff; padding: 15px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
-        nav a { text-decoration: none; color: #555555; font-weight: 600; font-size: 14px; }
-        nav a:hover { color: #bfa15f; }
-
-        /* Header */
-        header { text-align: center; padding: 50px 20px; background-color: #ffffff; border-bottom: 1px solid #eaeaea; }
-        header h1 { font-size: 2.2rem; color: #1a1a1a; margin-bottom: 10px; }
-        header p { font-size: 1.1rem; color: #666666; margin-bottom: 20px; }
-        .cta-btn { background-color: #1a1a1a; color: #ffffff; padding: 12px 30px; text-decoration: none; border-radius: 4px; }
-        .cta-btn:hover { background-color: #bfa15f; }
-
-        /* Grid System (Responsive) */
-        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1200px; margin: 40px auto; padding: 0 20px; }
-        .product-card { background-color: #ffffff; border: 1px solid #eaeaea; border-radius: 8px; padding: 25px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
-        .product-card:hover { transform: translateY(-5px); }
-        .price { color: #bfa15f; font-weight: 700; font-size: 1.25rem; margin: 10px 0; }
-        .order-btn { display: block; background-color: #1a1a1a; color: #ffffff; padding: 10px; text-decoration: none; border-radius: 4px; font-size: 14px; }
-        .order-btn:hover { background-color: #25D366; }
-
-        /* Footer */
-        footer { background-color: #1a1a1a; color: #aaaaaa; padding: 40px 20px; text-align: center; }
-        
-        /* Responsive Fixes */
-        @media (max-width: 480px) { header h1 { font-size: 1.7rem; } nav { flex-direction: column; } }
-    </style>
+  <meta charset="UTF-8">
+  <!-- This line is the only change! It stops phones from shrinking your text into tiny dots -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marvie Empire | Luxury Perfumes</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav><a href="#">Home</a><a href="#">Products</a></nav>
-    <header><h1>Marvie Luxury Perfumes</h1><p>Original scents for all.</p><a href="#shop" class="cta-btn">Shop Now</a></header>
-    <main id="shop">
-        <div class="products-grid">
-            <div class="product-card"><h3>Dior Sauvage</h3><p class="price">₦11,500</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <div class="product-card"><h3>Bleu De Chanel</h3><p class="price">₦9,000</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <div class="product-card"><h3>Tom Ford</h3><p class="price">₦9,500</p><a href="https://wa.me" class="order-btn">Order Now</a></div>
-            <!-- More products omitted for brevity, add similar blocks -->
-        </div>
-    </main>
-    <footer><p>&copy; 2026 Marvie Empire.</p></footer>
+<header>
+  <div class="logo"></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Contact.html">Contact</a>
+    <a href="#products">Products</a>
+    <a href="aboutus.html">About</a>
+    <a href="hair.html">HAIR ACCESSORIES</a>	 
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Marvie Luxury perfumes for Everyone</h1>
+    <p>Original perfumes for men and women.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="search-section">
+  <input id="search" placeholder="Search perfumes...">
+</section>
+
+<section id="products">
+  <h2>Our Perfumes</h2>
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="https://bing.com" alt="Dior Sauvage">
+      <div class="product-info">
+        <h3>Dior Sauvage</h3>
+		<h4>11,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.net">
+      <div class="product-info">
+        <h3>Bleu De Chanel</h3>
+		<h4>9,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>Tom Ford Oud Wood</h3>
+		<h4>9,500</h4>
+        <a href="https://wa.me Wood" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://bing.com" alt="Versace Eros">
+      <div class="product-info">
+        <h3>Versace Eros</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+   <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>original</h3>
+		<h4>5,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>	
+
+   <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>coconut oil perfume</h3>
+		<h4>3,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+ <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>touch pink</h3>
+		<h4>2,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+ <div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>bloom perfume</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>choco musk</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.net">
+      <div class="product-info">
+        <h3>oil perfume</h3>
+		<h4>1,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>peach talk</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+	
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>confetti spray</h3>
+		<h4>5,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>storm spray</h3>
+		<h4>4,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>riggs spray</h3>
+		<h4>4,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>9pm spray</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>small mosuf spray</h3>
+		<h4>4,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>big mosuf perfume</h3>
+		<h4>6,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>vanilla crush</h3>
+		<h4>3,500</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+<div class="product">
+      <img src="https://bing.com">
+      <div class="product-info">
+        <h3>candy crush</h3>
+		<h4>3,000</h4>
+        <a href="https://wa.me" class="buy-btn">Order Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Marvie Empire.</p>
+</footer>
 </body>
 </html>
+
 
