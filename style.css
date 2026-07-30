@@ -1,19 +1,20 @@
-/* General Reset */
+/* Clean Reset - Removed the rigid 960px width that broke mobile viewports */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-
 }
 
 body {
   background-color: #fdfdfd;
   color: #333;
   line-height: 1.6;
+  width: 100%;
+  overflow-x: hidden;
 }
 
-/* Header */
+/* Header Navigation Layout */
 header {
   display: flex;
   justify-content: space-between;
@@ -21,6 +22,8 @@ header {
   padding: 20px 50px;
   background: #d4af37;
   color: #fff;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 header .logo {
@@ -30,27 +33,33 @@ header .logo {
   background-size: contain;
 }
 
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
 header nav a {
   color: #fff;
   text-decoration: none;
-  margin: 0 15px;
+  margin: 5px 15px;
   font-weight: 500;
   transition: color 0.3s ease;
 }
 
 header nav a:hover {
-  color: #d4af37; /* Gold accent */
+  color: #111; /* Contrast dark accent over gold header */
 }
 
-/* Hero Section */
+/* Hero Section Graphics */
 .hero {
-  background: url('https://img.freepik.com/premium-photo/bottle-perfume-with-flowers-pink-background_447653-671.jpg?w=2000') no-repeat center center/cover;
+  background: url('https://freepik.com') no-repeat center center/cover;
   height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: #fff;
+  padding: 0 20px;
 }
 
 .hero-content h1 {
@@ -60,9 +69,9 @@ header nav a:hover {
 }
 
 .hero-content p {
-  font-size: 2rem;
+  font-size: 1.8rem;
   margin-bottom: 20px;
- color: #111;
+  color: #111;
 }
 
 .btn {
@@ -73,20 +82,22 @@ header nav a:hover {
   font-weight: bold;
   border-radius: 5px;
   transition: background 0.3s ease;
+  display: inline-block;
 }
 
 .btn:hover {
   background: #b7950b;
 }
 
-/* Search Section */
+/* Search Controls */
 .search-section {
   text-align: center;
-  padding: 30px;
+  padding: 30px 20px;
 }
 
 .search-section input {
-  width: 50%;
+  width: 100%;
+  max-width: 500px;
   padding: 12px;
   border: 1px solid #ccc;
   border-radius: 25px;
@@ -99,10 +110,12 @@ header nav a:hover {
   border-color: #d4af37;
 }
 
-/* Products Section */
+/* Fluid Product Grid System */
 #products {
-  padding: 50px;
+  padding: 50px 20px;
   text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 #products h2 {
@@ -113,7 +126,7 @@ header nav a:hover {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 30px;
 }
 
@@ -123,6 +136,9 @@ header nav a:hover {
   border-radius: 10px;
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .product:hover {
@@ -138,16 +154,26 @@ header nav a:hover {
 
 .product-info {
   padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
 
 .product-info h3 {
-  margin-bottom: 10px;
   font-size: 1.2rem;
   color: #111;
 }
 
+.product-info h4 {
+  font-size: 1.1rem;
+  color: #b7950b;
+}
+
 .buy-btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #d4af37;
   color: #111;
   padding: 8px 15px;
@@ -156,20 +182,20 @@ header nav a:hover {
   font-weight: bold;
   transition: background 0.3s ease;
   width: 150px;
-  height: 50px;
+  height: 45px;
+  margin-top: auto;
 }
 
 .buy-btn:hover {
-  background: #b7950b;
+  background: #25D366; /* Changes to classic WhatsApp green on click attempt */
+  color: #fff;
 }
 
-/* Footer CSS */
+/* Safe Fluid Footer Section Layout */
 .footer {
   background: #1a1a2e;
   color: #eee;
-  justify-content: space-between;
-  padding: 0px 700px 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 50px 20px 20px;
   margin-top: 60px;
 }
 
@@ -177,7 +203,7 @@ header nav a:hover {
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 40px;
   padding-bottom: 40px;
   border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -203,8 +229,6 @@ header nav a:hover {
 
 .footer-column ul {
   list-style: none;
-  padding: 0;
-  margin: 0;
 }
 
 .footer-column ul li {
@@ -218,7 +242,7 @@ header nav a:hover {
 }
 
 .footer-column ul li a:hover {
-  color: #4fc3f7;
+  color: #d4af37;
 }
 
 .social-links {
@@ -235,13 +259,13 @@ header nav a:hover {
   background: rgba(255,255,255,0.08);
   border-radius: 50%;
   text-decoration: none;
-  color: red;
+  color: #fff;
   font-size: 20px;
   transition: all 0.3s ease;
 }
 
 .social-links a:hover {
-  background: #4fc3f7;
+  background: #d4af37;
   transform: translateY(-3px);
 }
 
@@ -255,27 +279,36 @@ header nav a:hover {
 .footer-bottom {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 20px 0;
+  padding: 20px 0 0;
   text-align: center;
   opacity: 0.7;
   font-size: 14px;
 }
 
-/* Responsive */
+/* Smart Responsive Breakpoints */
 @media (max-width: 768px) {
-  .footer-container {
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  header nav {
+    justify-content: center;
+  }
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+    font-size: 1.3rem;
   }
 }
 
 @media (max-width: 480px) {
-  .footer-container {
-    grid-template-columns: 1fr;
-    gap: 25px;
+  #products {
+    padding: 30px 10px;
   }
- 
-  .footer {
-    padding: 40px 16px 0;
+  .product-grid {
+    grid-template-columns: 1fr; /* Stacks items single-file on micro screens */
   }
 }
+
