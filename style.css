@@ -1,4 +1,3 @@
-/* Clean Reset - Removed the rigid 960px width that broke mobile viewports */
 * {
   margin: 0;
   padding: 0;
@@ -14,7 +13,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Header Navigation Layout */
+/* Header */
 header {
   display: flex;
   justify-content: space-between;
@@ -47,10 +46,10 @@ header nav a {
 }
 
 header nav a:hover {
-  color: #111; /* Contrast dark accent over gold header */
+  color: #111;
 }
 
-/* Hero Section Graphics */
+/* Hero Section */
 .hero {
   background: url('https://freepik.com') no-repeat center center/cover;
   height: 70vh;
@@ -89,7 +88,7 @@ header nav a:hover {
   background: #b7950b;
 }
 
-/* Search Controls */
+/* Search Section */
 .search-section {
   text-align: center;
   padding: 30px 20px;
@@ -110,7 +109,7 @@ header nav a:hover {
   border-color: #d4af37;
 }
 
-/* Fluid Product Grid System */
+/* Products Section */
 #products {
   padding: 50px 20px;
   text-align: center;
@@ -146,10 +145,12 @@ header nav a:hover {
   box-shadow: 0 8px 20px rgba(0,0,0,0.1);
 }
 
+/* Crucial Fix: Keeps image container flexible so pictures display clearly */
 .product img {
   width: 100%;
   height: 250px;
-  object-fit: cover;
+  object-fit: contain;
+  background-color: #fafafa;
 }
 
 .product-info {
@@ -168,6 +169,7 @@ header nav a:hover {
 .product-info h4 {
   font-size: 1.1rem;
   color: #b7950b;
+  margin-bottom: 5px;
 }
 
 .buy-btn {
@@ -187,15 +189,15 @@ header nav a:hover {
 }
 
 .buy-btn:hover {
-  background: #25D366; /* Changes to classic WhatsApp green on click attempt */
+  background: #25D366;
   color: #fff;
 }
 
-/* Safe Fluid Footer Section Layout */
+/* Responsive Footer Styling */
 .footer {
   background: #1a1a2e;
   color: #eee;
-  padding: 50px 20px 20px;
+  padding: 60px 20px 30px;
   margin-top: 60px;
 }
 
@@ -203,28 +205,28 @@ header nav a:hover {
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 40px;
-  padding-bottom: 40px;
+  padding-bottom: 30px;
   border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
 .footer-column h3 {
-  font-size: 24px;
-  margin-bottom: 12px;
+  font-size: 22px;
+  margin-bottom: 15px;
   color: #fff;
 }
 
 .footer-column h4 {
   font-size: 18px;
-  margin-bottom: 16px;
+  margin-bottom: 15px;
   color: #fff;
 }
 
 .footer-column p {
   line-height: 1.6;
   opacity: 0.8;
-  margin-bottom: 16px;
+  font-size: 15px;
 }
 
 .footer-column ul {
@@ -245,47 +247,16 @@ header nav a:hover {
   color: #d4af37;
 }
 
-.social-links {
-  display: flex;
-  gap: 12px;
-}
-
-.social-links a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  background: rgba(255,255,255,0.08);
-  border-radius: 50%;
-  text-decoration: none;
-  color: #fff;
-  font-size: 20px;
-  transition: all 0.3s ease;
-}
-
-.social-links a:hover {
-  background: #d4af37;
-  transform: translateY(-3px);
-}
-
-.contact-info li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  opacity: 0.8;
-}
-
 .footer-bottom {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 20px 0 0;
+  padding-top: 20px;
   text-align: center;
   opacity: 0.7;
   font-size: 14px;
 }
 
-/* Smart Responsive Breakpoints */
+/* Mobile Media Queries */
 @media (max-width: 768px) {
   header {
     flex-direction: column;
@@ -308,7 +279,8 @@ header nav a:hover {
     padding: 30px 10px;
   }
   .product-grid {
-    grid-template-columns: 1fr; /* Stacks items single-file on micro screens */
+    grid-template-columns: 1fr;
   }
 }
+
 
